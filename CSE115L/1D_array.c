@@ -1,3 +1,4 @@
+// taking array input and print it 
 #include <stdio.h>
 
 int main()
@@ -22,6 +23,10 @@ int main()
 
     return 0;
 }
+
+
+//sum of two array 
+
 
 #include <stdio.h>
 
