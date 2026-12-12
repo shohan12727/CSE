@@ -22,3 +22,38 @@ int main()
 
     return 0;
 }
+
+#include <stdio.h>
+
+int main()
+{
+    int num;
+    printf("Enter number of elements: ");
+    scanf("%d", &num);
+    int array1[num], array2[num], array3[num];
+
+    printf("Enter 1st array\n");
+    for (int i = 0; i < num; i++)
+    {
+        scanf("%d", &array1[i]);
+    }
+
+    printf("Enter 2nd array\n");
+    for( int i = 0; i < num; i++)
+    {
+        scanf("%d", &array2[i]);
+    }
+
+    printf("Sum of two array \n");
+
+    for (int i = 0; i < num; i++)
+    {
+        array3[i] = array1[i] + array2[i];
+        printf("%d + %d = %d\n", array1[i], array2[i], array3[i]);
+    }
+
+    return 0;
+}
+
+
+
