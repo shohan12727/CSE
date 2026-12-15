@@ -131,3 +131,30 @@ int* getRandom( ) {
 //    return fibonacci(i-1) + fibonacci(i-2);
 // }
 
+#include <stdio.h>
+
+int main()
+{
+    FILE *fp;
+    char text[100];
+
+    // First input and write
+    fp = fopen("learning.txt", "w");
+
+    printf("Enter first line: ");
+    gets(text);
+
+    fprintf(fp, "%s\n", text);
+    fclose(fp);
+
+    // Second input and append
+    fp = fopen("learning.txt", "a");
+
+    printf("Enter another line: ");
+    gets(text);
+
+    fprintf(fp, "%s\n", text);
+    fclose(fp);
+
+    return 0;
+}
