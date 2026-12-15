@@ -92,3 +92,42 @@ void main()
     }
 }
 
+
+// C program to print all natural numbers from 1 to n using recursion.
+#include<stdio.h>
+int* getRandom();
+int main () {
+ int *p;
+ p = getRandom();
+ printf("address of %d\n",p);
+ printf("value at *p : %d\n", *p );
+return 0;
+}
+int* getRandom( ) {
+ static int j;
+ j=rand()%10;
+ printf("value of j: %d\n",j);
+ printf("Address of j: %d\n", &j);
+ return &j;
+}
+
+// int sum(int n){
+//     if(n==0)
+//        return 0;
+//     else
+//        return n+sum(n-1);  /*self call  to function sum() */
+// }
+
+
+// int factorial(int x)
+// {
+// if (n==1) return 1;
+// else return n*factorial(n-1);
+// }
+
+// int fibonacci(int i) {
+//    if(i == 0) return 0;
+//    if(i == 1) return 1;
+//    return fibonacci(i-1) + fibonacci(i-2);
+// }
+
